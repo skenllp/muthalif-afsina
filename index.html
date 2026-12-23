@@ -462,7 +462,113 @@
   </div>
 
   <!-- ===== RSVP ===== -->
-  
+  <section id="rsvp" aria-labelledby="rsvp-title">
+    <div class="rsvp-content">
+      <span class="section-eyebrow" data-aos="fade-up">Kindly Respond</span>
+      <h2 class="section-title" id="rsvp-title" data-aos="fade-up" data-aos-delay="100">RSVP</h2>
+      <p class="rsvp-subtitle" data-aos="fade-up" data-aos-delay="150">
+        Your presence will make our day complete. Please let us know if you can join us.
+      </p>
+
+      <div class="ornament-divider" data-aos="fade-in" data-aos-delay="200">
+        <span class="ornament-line"></span>
+        <span class="ornament-flower">✿</span>
+        <span class="ornament-line right"></span>
+      </div>
+
+      <form id="rsvp-form" data-aos="fade-up" data-aos-delay="250" novalidate>
+        <div class="rsvp-form-group">
+          <label for="rsvp-name">Your Name</label>
+          <input type="text" id="rsvp-name" name="name" maxlength="60" required autocomplete="name" placeholder="Full name" />
+        </div>
+
+        <div class="rsvp-form-group">
+          <label for="rsvp-phone">Phone Number</label>
+          <input type="tel" id="rsvp-phone" name="phone" maxlength="15" required autocomplete="tel" inputmode="tel" placeholder="e.g. 98765 43210" />
+        </div>
+
+        <div class="rsvp-form-group">
+          <label>Will you attend?</label>
+          <div class="rsvp-attend-toggle" role="radiogroup">
+            <input type="radio" id="rsvp-attend-yes" name="attend" value="Yes" checked />
+            <label for="rsvp-attend-yes" class="rsvp-attend-btn"><i class="fas fa-check" aria-hidden="true"></i> Joyfully Accept</label>
+            <input type="radio" id="rsvp-attend-no" name="attend" value="No" />
+            <label for="rsvp-attend-no" class="rsvp-attend-btn"><i class="fas fa-times" aria-hidden="true"></i> Regretfully Decline</label>
+          </div>
+        </div>
+
+        <div class="rsvp-form-group" id="rsvp-guests-group">
+          <label for="rsvp-guests">Number of Guests</label>
+          <select id="rsvp-guests" name="guests">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10+">10+</option>
+          </select>
+        </div>
+
+        <div class="rsvp-form-group">
+          <label for="rsvp-message">Message <span style="text-transform:none;letter-spacing:0;">(optional)</span></label>
+          <textarea id="rsvp-message" name="message" maxlength="300" placeholder="Any note for the family…"></textarea>
+        </div>
+
+        <button type="submit" class="rsvp-btn">
+          <i class="fas fa-envelope" aria-hidden="true"></i><span>Send RSVP</span>
+        </button>
+        <p class="rsvp-status" id="rsvp-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== WISHES WALL ===== -->
+  <section id="wishes" aria-labelledby="wishes-title">
+    <div class="wishes-bg-pattern" aria-hidden="true"></div>
+    <div class="wishes-content">
+      <span class="section-eyebrow" data-aos="fade-up">Duas &amp; Blessings</span>
+      <h2 class="section-title" id="wishes-title" data-aos="fade-up" data-aos-delay="100">Wishes Wall</h2>
+      <p class="wishes-subtitle" data-aos="fade-up" data-aos-delay="150">
+        Leave your duas and wishes for Abdul Muthalif &amp; Afsina. Everyone who visits can see them.
+      </p>
+
+      <div class="ornament-divider" data-aos="fade-in" data-aos-delay="200">
+        <span class="ornament-line"></span>
+        <span class="ornament-flower">✿</span>
+        <span class="ornament-line right"></span>
+      </div>
+
+      <form id="wish-form" class="wish-form" data-aos="fade-up" data-aos-delay="250" novalidate>
+        <label class="wish-field">
+          <span class="wish-label">Your Name</span>
+          <input type="text" name="name" maxlength="60" required autocomplete="name" placeholder="e.g. Fathima &amp; Family" />
+        </label>
+        <label class="wish-field">
+          <span class="wish-label">Your Wish</span>
+          <textarea name="message" rows="4" maxlength="500" required placeholder="Barakallahu lakuma wa baraka alaikuma…"></textarea>
+          <span class="wish-counter" aria-live="polite"><span id="wish-count">0</span>/500</span>
+        </label>
+        <!-- Honeypot (spam trap) -->
+        <input type="text" name="website" class="wish-hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <button type="submit" class="wish-btn">
+          <i class="fas fa-paper-plane" aria-hidden="true"></i><span>Send Wish</span>
+        </button>
+        <p class="wish-status" id="wish-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="wishes-meta">
+        <span id="wishes-total"></span>
+      </div>
+      <div id="wishes-list" class="wishes-list" aria-live="polite">
+        <p class="wishes-empty">Loading wishes…</p>
+      </div>
+      <button type="button" id="wishes-more" class="wishes-more" hidden>Show more wishes</button>
+    </div>
+  </section>
 
   <!-- ===== REGARDS SECTION ===== -->
   <section id="regards">
@@ -582,6 +688,7 @@
   <script src="js/main.js"></script>
   <script src="js/animations.js"></script>
   <script src="js/countdown.js"></script>
+  <script src="js/wishes.js"></script>
 
 </body>
 

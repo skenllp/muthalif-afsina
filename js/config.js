@@ -24,6 +24,11 @@ window.WEDDING_CONFIG = {
       "target": "2027-05-03T11:00:00+05:30"
     }
   },
+  "wishes": {
+    // Paste your Google Apps Script Web App URL here (see apps-script/README.md).
+    // Leave empty to keep wishes only on this device (demo mode).
+    "apiUrl": "https://script.google.com/macros/s/AKfycbytfx3gHACrUbHXLeFaBuBvFQaqYvecKLiamRseyMBAD918cdxH5THODTfEKu0D6X2X/exec"
+  },
   "music": {
     "src": "assets/music.mp3",
     "volume": 0.45
