@@ -1,0 +1,274 @@
+/* ===== TABLET: 900px ===== */
+@media (max-width: 900px) {
+  #hero {
+    justify-content: center;
+  }
+
+  .hero-photo {
+    width: 100%;
+  }
+
+  .hero-photo img {
+    object-position: center 20%;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      160deg,
+      rgba(250, 246, 240, 0.90) 0%,
+      rgba(242, 235, 227, 0.72) 45%,
+      rgba(250, 246, 240, 0.92) 100%
+    );
+  }
+
+  .hero-content {
+    text-align: center;
+    margin-left: 0;
+    max-width: 620px;
+  }
+
+  .hero-divider {
+    justify-content: center;
+  }
+
+  .hero-date {
+    display: block;
+  }
+
+  /* Events: stack to single column on tablet */
+  .events-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .couple-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .couple-divider-center {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .couple-divider-center .vline {
+    width: 60px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+  }
+
+  .parents-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .countdown-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .timeline::before {
+    left: 24px;
+    background: linear-gradient(to bottom, transparent, var(--blue-light), transparent);
+  }
+
+  .timeline-item {
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-text {
+    text-align: left;
+    order: 0;
+  }
+
+  .timeline-item:nth-child(even) .timeline-text {
+    grid-column: auto;
+  }
+
+  .timeline-item:nth-child(even) .timeline-empty {
+    display: none;
+  }
+
+  .timeline {
+    padding: 0 0 0 12px;
+  }
+
+  /* Gallery: 2-column on tablet */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Regards: stack to single column */
+  .regards-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .regards-divider {
+    width: 80px;
+    height: 1px;
+    min-height: unset;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+    margin: 8px auto;
+    align-self: auto;
+  }
+
+  .regards-col {
+    padding: 28px 16px;
+  }
+
+  .regards-heading::before,
+  .regards-heading::after {
+    width: 28px;
+  }
+}
+
+/* MOBILE: 480px */
+@media (max-width: 480px) {
+  .nav {
+    padding: 16px 20px;
+  }
+
+  #hero {
+    min-height: 100svh;
+  }
+
+  .hero-content {
+    padding: 80px 16px 40px;
+  }
+
+  #bismillah-section,
+  #opening,
+  #couple,
+  #events,
+  #countdown,
+  #quote-section,
+  #love-story,
+  #gallery,
+  #rsvp,
+  #regards,
+  #parents {
+    padding: 80px 16px;
+  }
+
+  .countdown-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .countdown-box {
+    padding: 24px 12px;
+  }
+
+  .countdown-number {
+    font-size: clamp(36px, 10vw, 56px);
+  }
+
+  .event-card {
+    padding: 36px 20px;
+  }
+
+  .couple-card {
+    padding: 36px 20px;
+  }
+
+  footer {
+    padding: 60px 16px 32px;
+  }
+
+  .opening-couple-photo {
+    max-width: 100%;
+  }
+
+  .maps-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .rsvp-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .ornament-line {
+    width: 50px;
+  }
+
+  /* Gallery: single column on mobile */
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .gallery-item img {
+    height: 220px;
+  }
+
+  /* Invitation message */
+  .invitation-message {
+    padding: 32px 20px;
+  }
+
+  /* Regards */
+  .regards-heading::before,
+  .regards-heading::after {
+    display: none;
+  }
+}
+
+/* ===== EXTRA SMALL: 360px ===== */
+@media (max-width: 360px) {
+  .hero-name-bride,
+  .hero-name-groom {
+    font-size: 44px;
+  }
+
+  .hero-and {
+    font-size: 28px;
+  }
+
+  .countdown-grid {
+    gap: 10px;
+  }
+
+  .regards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== SHORT VIEWPORTS: avoid scroll-hint overlapping hero text ===== */
+@media (max-height: 700px) {
+  .hero-scroll-hint {
+    display: none;
+  }
+}
+
+/* Fit for single event and longer names */
+.events-grid > .event-card:only-child { grid-column: 1 / -1; justify-self: center; width: 100%; max-width: 460px; }
+@media (max-width: 480px) { .hero-name-bride, .hero-name-groom { font-size: min(52px, 12.5vw); } }
+
+/* Hero photo and portrait frame */
+.hero-photo { position: absolute; top: 0; bottom: 0; right: 0; left: 40%; z-index: 0; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.opening-couple-photo .couple-photo-frame { max-width: 420px; margin-left: auto; margin-right: auto; }
+@media (min-width: 901px) { #hero .hero-content { margin: 0; width: 44%; } }
+@media (max-width: 900px) {
+  .hero-photo { left: 0; }
+  .hero-overlay { background: linear-gradient(to bottom, rgba(250,246,240,0.88) 0%, rgba(250,246,240,0.62) 50%, rgba(250,246,240,0.82) 100%); }
+}
+
+/* Couple name font */
+.gate-names, .hero-name-bride, .hero-name-groom, .invitation-groom-name, .invitation-bride-name,
+.parents-card-name, .footer-names, .nav-logo { font-family: 'Parisienne', cursive; }
+
+/* Readable hero text over the photo */
+#hero .hero-label, #hero .hero-welcoming, #hero .hero-and, #hero .hero-date-text { color: #3b0a16; font-weight: 700; }
+#hero .hero-name-bride, #hero .hero-name-groom { color: #6e0f2a; }
+#hero .hero-date-number { color: #4a2f00; }
+#hero .hero-content p, #hero .hero-names { text-shadow: 0 0 6px #fffaf0, 0 0 12px #fffaf0, 0 0 2px #fffaf0; }
+#hero .hero-date { background: rgba(255, 250, 240, 0.85); }
